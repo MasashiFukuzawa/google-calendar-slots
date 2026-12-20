@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Google Calendar Slots",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Googleカレンダーで表示中の5日・7日から、30分／60分以上の空き時間を1クリックでコピーします。",
   "permissions": ["activeTab", "scripting", "clipboardWrite", "storage"],
   "background": {
